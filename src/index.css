@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.transform {
+  transition: transform 0.2s ease;
+}
+
+/* Transición para filas expandibles */
+.transition-all {
+  transition: all 0.3s ease;
+}
